@@ -1,0 +1,74 @@
+{
+    "skills": [
+        {
+            "id": "1",
+            "src": "./img/product-chain-1.png",
+            "title": "Front-End",
+            "description": "lorem ipsum dolar sit amet, consectetur adipiscing elit. Suspenmdiss varius eim in eros elementum tristique"
+        },
+         {
+            "id": "2",
+            "src": "./img/tag-1.png",
+            "title": "Back-End",
+            "description": "lorem ipsum dolar sit amet, consectetur adipiscing elit. Suspenmdiss varius eim in eros elementum tristique"
+        },
+         {
+            "id": "3",
+            "src": "./img/feather-pen-2.png",
+            "title": "UI & UX Design",
+            "description": "lorem ipsum dolar sit amet, consectetur adipiscing elit. Suspenmdiss varius eim in eros elementum tristique"
+        },
+         {
+            "id": "4",
+            "src": "./img/feather-pen-1.png",
+            "title": "Webflow Development",
+            "description": "lorem ipsum dolar sit amet, consectetur adipiscing elit. Suspenmdiss varius eim in eros elementum tristique"
+        }
+    ],
+    "portfolio": [
+        {
+            "id": "1",
+            "src": "./img/placeholder-image.png",
+            "title": "Abuse",
+            "description": "lorem ipsum dolar sit amet, consectetur adipiscing elit. Suspenmdiss varius eim in eros elementum tristique", "link": "View In Github"
+        },
+         {
+            "id": "2",
+            "src": "./img/placeholder-image-1.png",
+            "title": "App Dashboard",
+            "description": "lorem ipsum dolar sit amet, consectetur adipiscing elit. Suspenmdiss varius eim in eros elementum tristique", "link": "View In Github"
+        },
+         {
+            "id": "3",
+            "src": "./img/placeholder-image-2.png",
+            "title": "Easy Rentn",
+            "description": "lorem ipsum dolar sit amet, consectetur adipiscing elit. Suspenmdiss varius eim in eros elementum tristique", "link": "View In Github"
+        }
+    ],
+    "testimonial": [
+        {
+            "id": "1",
+            "count": "5",  
+            "src": "./img/avatar-image.png",
+            "description": "lorem ipsum dolar sit amet, consectetur adipiscing elit. Suspenmdiss varius eim in eros elementum tristique",
+            "author_name": "Satya Nadalla",
+            "author_designation": "AdVerse"
+        },
+         {
+            "id": "2",
+            "count": "5",  
+            "src": "./img/avatar-image-1.png",
+            "description": "lorem ipsum dolar sit amet, consectetur adipiscing elit. Suspenmdiss varius eim in eros elementum tristique",
+            "author_name": "Segun Ayodeji",
+            "author_designation": "Microsoft"
+        },
+         {
+            "id": "3",
+            "count": "5",  
+            "src": "./img/avatar-image-2.png",
+            "description": "lorem ipsum dolar sit amet, consectetur adipiscing elit. Suspenmdiss varius eim in eros elementum tristique",
+            "author_name": "Jensen Huang",
+            "author_designation": "Nvidia"
+        }
+    ]
+}
