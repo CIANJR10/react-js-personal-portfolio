@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/react-js-personal-portfolio/static/css/main.012a8624.css",
-    "main.js": "/react-js-personal-portfolio/static/js/main.589e2bbd.js",
+    "main.js": "/react-js-personal-portfolio/static/js/main.4858965f.js",
     "index.html": "/react-js-personal-portfolio/index.html",
     "main.012a8624.css.map": "/react-js-personal-portfolio/static/css/main.012a8624.css.map",
-    "main.589e2bbd.js.map": "/react-js-personal-portfolio/static/js/main.589e2bbd.js.map"
+    "main.4858965f.js.map": "/react-js-personal-portfolio/static/js/main.4858965f.js.map"
   },
   "entrypoints": [
     "static/css/main.012a8624.css",
-    "static/js/main.589e2bbd.js"
+    "static/js/main.4858965f.js"
   ]
 }
